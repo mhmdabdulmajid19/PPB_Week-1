@@ -5,9 +5,10 @@ import { MedicationController } from
 const router = express.Router(); 
  
 router.get("/", MedicationController.getAll); 
+router.get("/paginated", MedicationController.getPaginated);
 router.get("/:id", MedicationController.getById); 
 router.post("/", MedicationController.create); 
 router.put("/:id", MedicationController.update); 
 router.delete("/:id", MedicationController.remove); 
- 
+
 export default router;
